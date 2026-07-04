@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StatusHub | Service Status Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-ENjdO4Dr2bkBIFxQpeoYz1Fx6dN6gq8K7Nf5Z7X0h4gKZl5Q5FHPa9vegBPZVZ6j" crossorigin="anonymous" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell fade-in">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span class="brand-title"><span>Status</span><span>Hub</span></span>
+        </div>
+        <nav class="nav-menu">
+          <a class="active" href="#">Status</a>
+          <a href="#services">Incidents</a>
+          <a href="#incidents">Maintenance</a>
+          <a href="#">About</a>
+        </nav>
+        <button class="subscribe-btn" type="button">
+          <span class="btn-icon">+</span>
+          Subscribe to Updates
+        </button>
+      </header>
+
+      <main class="container-xl">
+        <section class="status-banner">
+          <div class="banner-content">
+            <div class="banner-dot"></div>
+            <div class="banner-copy">
+              <h2>All Systems Operational</h2>
+              <p>Updated 25/06/2026 | 99.98% uptime over 90 days</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="services-grid" id="services">
+          <article class="status-card">
+            <div class="card-top">
+              <div class="service-name">
+                <div class="service-icon">AP</div>
+                <div>
+                  <p class="service-label">API</p>
+                </div>
+              </div>
+              <span class="status-pill ok">Operational</span>
+            </div>
+            <div class="uptime-bars">
+              <div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div>
+            </div>
+            <div class="card-bottom">
+              <span>99.99% uptime</span>
+              <span>90 days</span>
+            </div>
+          </article>
+
+          <article class="status-card">
+            <div class="card-top">
+              <div class="service-name">
+                <div class="service-icon">DB</div>
+                <div>
+                  <p class="service-label">Database</p>
+                </div>
+              </div>
+              <span class="status-pill ok">Operational</span>
+            </div>
+            <div class="uptime-bars">
+              <div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div>
+            </div>
+            <div class="card-bottom">
+              <span>99.92% uptime</span>
+              <span>90 days</span>
+            </div>
+          </article>
+
+          <article class="status-card">
+            <div class="card-top">
+              <div class="service-name">
+                <div class="service-icon">PM</div>
+                <div>
+                  <p class="service-label">Payments</p>
+                </div>
+              </div>
+              <span class="status-pill warn">Degraded</span>
+            </div>
+            <div class="uptime-bars">
+              <div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar warn"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar warn"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div>
+            </div>
+            <div class="card-bottom">
+              <span>99.37% uptime</span>
+              <span>90 days</span>
+            </div>
+          </article>
+
+          <article class="status-card">
+            <div class="card-top">
+              <div class="service-name">
+                <div class="service-icon">CD</div>
+                <div>
+                  <p class="service-label">CDN</p>
+                </div>
+              </div>
+              <span class="status-pill ok">Operational</span>
+            </div>
+            <div class="uptime-bars">
+              <div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div>
+            </div>
+            <div class="card-bottom">
+              <span>99.95% uptime</span>
+              <span>90 days</span>
+            </div>
+          </article>
+
+          <article class="status-card">
+            <div class="card-top">
+              <div class="service-name">
+                <div class="service-icon">EM</div>
+                <div>
+                  <p class="service-label">Email Service</p>
+                </div>
+              </div>
+              <span class="status-pill ok">Operational</span>
+            </div>
+            <div class="uptime-bars">
+              <div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar warn"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div>
+            </div>
+            <div class="card-bottom">
+              <span>99.81% uptime</span>
+              <span>90 days</span>
+            </div>
+          </article>
+
+          <article class="status-card">
+            <div class="card-top">
+              <div class="service-name">
+                <div class="service-icon">WH</div>
+                <div>
+                  <p class="service-label">Webhooks</p>
+                </div>
+              </div>
+              <span class="status-pill ok">Operational</span>
+            </div>
+            <div class="uptime-bars">
+              <div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div><div class="bar ok"></div>
+            </div>
+            <div class="card-bottom">
+              <span>99.94% uptime</span>
+              <span>90 days</span>
+            </div>
+          </article>
+        </section>
+
+        <section class="incident-card" id="incidents">
+          <div class="incident-header">
+            <div>
+              <h3>Incident History</h3>
+              <p>Recent events and resolved issues affecting platform services.</p>
+            </div>
+          </div>
+          <div class="incident-table">
+            <div class="incident-row">
+              <div>
+                <h5>Elevated Payment Latency</h5>
+                <p class="incident-details">Resolved</p>
+              </div>
+              <div class="incident-details">18 Jun 2026</div>
+              <div class="incident-details">26 min</div>
+              <div class="incident-tag warn">Degraded</div>
+            </div>
+            <div class="incident-row">
+              <div>
+                <h5>Email Delivery Delay</h5>
+                <p class="incident-details">Resolved</p>
+              </div>
+              <div class="incident-details">11 Jun 2026</div>
+              <div class="incident-details">1h 12m</div>
+              <div class="incident-tag down">Outage</div>
+            </div>
+            <div class="incident-row">
+              <div>
+                <h5>Scheduled Database Maintenance</h5>
+                <p class="incident-details">Completed</p>
+              </div>
+              <div class="incident-details">4 Jun 2026</div>
+              <div class="incident-details">2:00 IST</div>
+              <div class="incident-tag muted">Maintenance</div>
+            </div>
+            <div class="incident-row">
+              <div>
+                <h5>API Response Degradation</h5>
+                <p class="incident-details">Resolved</p>
+              </div>
+              <div class="incident-details">27 May 2026</div>
+              <div class="incident-details">18 min</div>
+              <div class="incident-tag warn">Degraded</div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div>© 2026 StatusHub. All rights reserved.</div>
+        <div class="footer-right">Status updates provided with ❤️ from the StatusHub team</div>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
